@@ -1,3 +1,5 @@
+
+
 # DANet
 DANet: Divergent Activation for Weakly Supervised Object Localization，in ICCV 2019
 ## Introduction
@@ -34,7 +36,7 @@ Download the images of CUB-200-2011 dataset and place the data at $DANet_ROOT/da
     ~~~
 - Note
  1. Using modified VGG(vgg_DA_p) could achieve higher performance for both CAM and DANet.
- 2. The valiation code uses simple thresholding, using localization method provided by [CAM](https://github.com/metalbubble/CAM) may gets greater localization results.
+ 2. The validation code uses simple thresholding, using localization method provided by [CAM](https://github.com/metalbubble/CAM) may gets greater localization results.
  
  ## Visualization
  <img src='figs/results_CUB.png' align="center" width="400px"> <img src='figs/results_ILSVRC.png' align="center" width="400px">
